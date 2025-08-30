@@ -1,0 +1,4188 @@
+{
+  "name": "report",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Data Professional Survey",
+        "lineageTag": "f4f3f94c-f5d2-4119-934c-ec868c3419b0",
+        "columns": [
+          {
+            "name": "Unique ID",
+            "dataType": "string",
+            "sourceColumn": "Unique ID",
+            "lineageTag": "e16ee9be-6e5e-4153-bdbd-5256fcd2da2b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Email",
+            "dataType": "string",
+            "sourceColumn": "Email",
+            "lineageTag": "6ecac642-9fc7-496d-87a7-3e5226b9a803",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Date Taken (America/New_York)",
+            "dataType": "dateTime",
+            "sourceColumn": "Date Taken (America/New_York)",
+            "formatString": "Long Date",
+            "lineageTag": "ca917356-000e-40a4-9bb4-deb583a19d6d",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "relationship": "2ce2cf43-91d6-4dd6-b75a-71152d487036",
+                "defaultHierarchy": {
+                  "table": "LocalDateTable_8285e371-93b5-479c-af97-401469f560d5",
+                  "hierarchy": "Date Hierarchy"
+                },
+                "isDefault": true
+              }
+            ],
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ]
+          },
+          {
+            "name": "Time Taken (America/New_York)",
+            "dataType": "dateTime",
+            "sourceColumn": "Time Taken (America/New_York)",
+            "formatString": "Long Time",
+            "lineageTag": "ba55dd89-8f46-4032-ab12-46440e055d8b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Time"
+              }
+            ]
+          },
+          {
+            "name": "Time Spent",
+            "dataType": "dateTime",
+            "sourceColumn": "Time Spent",
+            "formatString": "Long Time",
+            "lineageTag": "cc81301a-faa0-40f5-9245-f925ed2fff7a",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Time"
+              }
+            ]
+          },
+          {
+            "name": "Q1 - Which Title Best Fits your Current Role?",
+            "dataType": "string",
+            "sourceColumn": "Q1 - Which Title Best Fits your Current Role?",
+            "lineageTag": "f8672621-b85a-4093-a8b9-48d86d91603f",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q2 - Did you switch careers into Data?",
+            "dataType": "string",
+            "sourceColumn": "Q2 - Did you switch careers into Data?",
+            "lineageTag": "81379768-b466-4c0f-8d39-6a3294b706d0",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q3 - Current Yearly Salary (in USD)",
+            "dataType": "string",
+            "sourceColumn": "Q3 - Current Yearly Salary (in USD)",
+            "lineageTag": "41b3cf4c-7a35-41ac-94a0-9c2da8a50e31",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Average Salary",
+            "dataType": "double",
+            "sourceColumn": "Average Salary",
+            "lineageTag": "3e8b4f1d-c760-4513-a363-a6038a37666f",
+            "summarizeBy": "sum",
+            "changedProperties": [
+              {
+                "property": "DataType"
+              }
+            ],
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ]
+          },
+          {
+            "name": "Q4 - What Industry do you work in?",
+            "dataType": "string",
+            "sourceColumn": "Q4 - What Industry do you work in?",
+            "lineageTag": "68bdfe08-2f59-4abc-84fe-2062b18ed949",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q5 - Favorite Programming Language",
+            "dataType": "string",
+            "sourceColumn": "Q5 - Favorite Programming Language",
+            "lineageTag": "8477d762-ed88-4852-8119-764cc13815fe",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Salary)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Salary)",
+            "formatString": "0",
+            "lineageTag": "a23c9307-9858-442c-9950-c889eb917980",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)",
+            "formatString": "0",
+            "lineageTag": "1a1b6354-5f78-47d0-9d3f-99bf38edcda2",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Coworkers)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Coworkers)",
+            "formatString": "0",
+            "lineageTag": "ad4b7b5d-7b2c-4c12-aa46-3cc5ce3a7f56",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Management)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Management)",
+            "formatString": "0",
+            "lineageTag": "2e5e0c44-2899-4430-b969-f74c1d49b287",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Upward Mobility)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Upward Mobility)",
+            "formatString": "0",
+            "lineageTag": "b132d25c-abe8-4a3a-852d-e09ea29294a9",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q6 - How Happy are you in your Current Position with the following? (Learning New Things)",
+            "dataType": "int64",
+            "sourceColumn": "Q6 - How Happy are you in your Current Position with the following? (Learning New Things)",
+            "formatString": "0",
+            "lineageTag": "41bd7054-e35e-40ba-aeb7-a46e9ffc5b24",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q7 - How difficult was it for you to break into Data?",
+            "dataType": "string",
+            "sourceColumn": "Q7 - How difficult was it for you to break into Data?",
+            "lineageTag": "ce073e6c-1da8-48bb-9528-89c849cd1cf2",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q8 - If you were to look for a new job today, what would be the most important thing to you?",
+            "dataType": "string",
+            "sourceColumn": "Q8 - If you were to look for a new job today, what would be the most important thing to you?",
+            "lineageTag": "cef10fca-db22-4639-b4ce-3746d295189e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q9 - Male/Female?",
+            "dataType": "string",
+            "sourceColumn": "Q9 - Male/Female?",
+            "lineageTag": "e1a465b5-d592-4f4a-a8b8-e35733738563",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q10 - Current Age",
+            "dataType": "int64",
+            "sourceColumn": "Q10 - Current Age",
+            "formatString": "0",
+            "lineageTag": "92239ded-5023-4f8e-bdc1-91eec3da50ec",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q11 - Which Country do you live in?",
+            "dataType": "string",
+            "sourceColumn": "Q11 - Which Country do you live in?",
+            "lineageTag": "63b578c3-6edd-460e-ae04-420af10f1167",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q12 - Highest Level of Education",
+            "dataType": "string",
+            "sourceColumn": "Q12 - Highest Level of Education",
+            "lineageTag": "f3e2a499-5748-4d52-a2ba-aa8b6cd4b1fc",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Q13 - Ethnicity",
+            "dataType": "string",
+            "sourceColumn": "Q13 - Ethnicity",
+            "lineageTag": "294fab91-9244-417a-b02c-36d944924323",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Data Professional Survey",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\PC\\OneDrive\\Desktop\\Power BI - Final Project.xlsx\"), null, true),",
+                "    #\"Data Professional Survey_Sheet\" = Source{[Item=\"Data Professional Survey\",Kind=\"Sheet\"]}[Data],",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(#\"Data Professional Survey_Sheet\", [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Unique ID\", type text}, {\"Email\", type text}, {\"Date Taken (America/New_York)\", type date}, {\"Time Taken (America/New_York)\", type time}, {\"Browser\", type text}, {\"OS\", type text}, {\"City\", type text}, {\"Country\", type text}, {\"Referrer\", type text}, {\"Time Spent\", type time}, {\"Q1 - Which Title Best Fits your Current Role?\", type text}, {\"Q2 - Did you switch careers into Data?\", type text}, {\"Q3 - Current Yearly Salary (in USD)\", type text}, {\"Q4 - What Industry do you work in?\", type text}, {\"Q5 - Favorite Programming Language\", type text}, {\"Q6 - How Happy are you in your Current Position with the following? (Salary)\", Int64.Type}, {\"Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)\", Int64.Type}, {\"Q6 - How Happy are you in your Current Position with the following? (Coworkers)\", Int64.Type}, {\"Q6 - How Happy are you in your Current Position with the following? (Management)\", Int64.Type}, {\"Q6 - How Happy are you in your Current Position with the following? (Upward Mobility)\", Int64.Type}, {\"Q6 - How Happy are you in your Current Position with the following? (Learning New Things)\", Int64.Type}, {\"Q7 - How difficult was it for you to break into Data?\", type text}, {\"Q8 - If you were to look for a new job today, what would be the most important thing to you?\", type text}, {\"Q9 - Male/Female?\", type text}, {\"Q10 - Current Age\", Int64.Type}, {\"Q11 - Which Country do you live in?\", type text}, {\"Q12 - Highest Level of Education\", type text}, {\"Q13 - Ethnicity\", type text}}),",
+                "    #\"Removed Columns\" = Table.RemoveColumns(#\"Changed Type\",{\"Browser\", \"OS\", \"City\", \"Country\", \"Referrer\"}),",
+                "    #\"Split Column by Delimiter\" = Table.SplitColumn(#\"Removed Columns\", \"Q1 - Which Title Best Fits your Current Role?\", Splitter.SplitTextByEachDelimiter({\"(\"}, QuoteStyle.Csv, false), {\"Q1 - Which Title Best Fits your Current Role?.1\", \"Q1 - Which Title Best Fits your Current Role?.2\"}),",
+                "    #\"Changed Type1\" = Table.TransformColumnTypes(#\"Split Column by Delimiter\",{{\"Q1 - Which Title Best Fits your Current Role?.1\", type text}, {\"Q1 - Which Title Best Fits your Current Role?.2\", type text}}),",
+                "    #\"Removed Columns1\" = Table.RemoveColumns(#\"Changed Type1\",{\"Q1 - Which Title Best Fits your Current Role?.2\"}),",
+                "    #\"Split Column by Delimiter1\" = Table.SplitColumn(#\"Removed Columns1\", \"Q5 - Favorite Programming Language\", Splitter.SplitTextByEachDelimiter({\":\"}, QuoteStyle.Csv, false), {\"Q5 - Favorite Programming Language.1\", \"Q5 - Favorite Programming Language.2\"}),",
+                "    #\"Changed Type2\" = Table.TransformColumnTypes(#\"Split Column by Delimiter1\",{{\"Q5 - Favorite Programming Language.1\", type text}, {\"Q5 - Favorite Programming Language.2\", type text}}),",
+                "    #\"Removed Columns2\" = Table.RemoveColumns(#\"Changed Type2\",{\"Q5 - Favorite Programming Language.2\"}),",
+                "    #\"Duplicated Column\" = Table.DuplicateColumn(#\"Removed Columns2\", \"Q3 - Current Yearly Salary (in USD)\", \"Q3 - Current Yearly Salary (in USD) - Copy\"),",
+                "    #\"Split Column by Character Transition\" = Table.SplitColumn(#\"Duplicated Column\", \"Q3 - Current Yearly Salary (in USD) - Copy\", Splitter.SplitTextByCharacterTransition({\"0\"..\"9\"}, (c) => not List.Contains({\"0\"..\"9\"}, c)), {\"Q3 - Current Yearly Salary (in USD) - Copy.1\", \"Q3 - Current Yearly Salary (in USD) - Copy.2\", \"Q3 - Current Yearly Salary (in USD) - Copy.3\"}),",
+                "    #\"Removed Columns3\" = Table.RemoveColumns(#\"Split Column by Character Transition\",{\"Q3 - Current Yearly Salary (in USD) - Copy.3\"}),",
+                "    #\"Replaced Value\" = Table.ReplaceValue(#\"Removed Columns3\",\"k\",\"\",Replacer.ReplaceText,{\"Q3 - Current Yearly Salary (in USD) - Copy.2\"}),",
+                "    #\"Replaced Value1\" = Table.ReplaceValue(#\"Replaced Value\",\"-\",\"\",Replacer.ReplaceText,{\"Q3 - Current Yearly Salary (in USD) - Copy.2\"}),",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Replaced Value1\", each true),",
+                "    #\"Replaced Value2\" = Table.ReplaceValue(#\"Filtered Rows\",\"+\",\"225\",Replacer.ReplaceText,{\"Q3 - Current Yearly Salary (in USD) - Copy.2\"}),",
+                "    #\"Filtered Rows1\" = Table.SelectRows(#\"Replaced Value2\", each true),",
+                "    #\"Changed Type3\" = Table.TransformColumnTypes(#\"Filtered Rows1\",{{\"Q3 - Current Yearly Salary (in USD) - Copy.1\", Int64.Type}, {\"Q3 - Current Yearly Salary (in USD) - Copy.2\", Int64.Type}}),",
+                "    #\"Added Custom\" = Table.AddColumn(#\"Changed Type3\", \"Custom\", each ([#\"Q3 - Current Yearly Salary (in USD) - Copy.1\"] + [#\"Q3 - Current Yearly Salary (in USD) - Copy.2\"]) / 2),",
+                "    #\"Renamed Columns\" = Table.RenameColumns(#\"Added Custom\",{{\"Custom\", \"Average Salary\"}}),",
+                "    #\"Removed Columns4\" = Table.RemoveColumns(#\"Renamed Columns\",{\"Q3 - Current Yearly Salary (in USD) - Copy.1\", \"Q3 - Current Yearly Salary (in USD) - Copy.2\"}),",
+                "    #\"Reordered Columns\" = Table.ReorderColumns(#\"Removed Columns4\",{\"Unique ID\", \"Email\", \"Date Taken (America/New_York)\", \"Time Taken (America/New_York)\", \"Time Spent\", \"Q1 - Which Title Best Fits your Current Role?.1\", \"Q2 - Did you switch careers into Data?\", \"Q3 - Current Yearly Salary (in USD)\", \"Average Salary\", \"Q4 - What Industry do you work in?\", \"Q5 - Favorite Programming Language.1\", \"Q6 - How Happy are you in your Current Position with the following? (Salary)\", \"Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)\", \"Q6 - How Happy are you in your Current Position with the following? (Coworkers)\", \"Q6 - How Happy are you in your Current Position with the following? (Management)\", \"Q6 - How Happy are you in your Current Position with the following? (Upward Mobility)\", \"Q6 - How Happy are you in your Current Position with the following? (Learning New Things)\", \"Q7 - How difficult was it for you to break into Data?\", \"Q8 - If you were to look for a new job today, what would be the most important thing to you?\", \"Q9 - Male/Female?\", \"Q10 - Current Age\", \"Q11 - Which Country do you live in?\", \"Q12 - Highest Level of Education\", \"Q13 - Ethnicity\"}),",
+                "    #\"Split Column by Delimiter2\" = Table.SplitColumn(#\"Reordered Columns\", \"Q11 - Which Country do you live in?\", Splitter.SplitTextByEachDelimiter({\"(\"}, QuoteStyle.Csv, false), {\"Q11 - Which Country do you live in?.1\", \"Q11 - Which Country do you live in?.2\"}),",
+                "    #\"Changed Type4\" = Table.TransformColumnTypes(#\"Split Column by Delimiter2\",{{\"Q11 - Which Country do you live in?.1\", type text}, {\"Q11 - Which Country do you live in?.2\", type text}}),",
+                "    #\"Removed Columns5\" = Table.RemoveColumns(#\"Changed Type4\",{\"Q11 - Which Country do you live in?.2\"}),",
+                "    #\"Split Column by Delimiter3\" = Table.SplitColumn(#\"Removed Columns5\", \"Q4 - What Industry do you work in?\", Splitter.SplitTextByEachDelimiter({\"(\"}, QuoteStyle.Csv, false), {\"Q4 - What Industry do you work in?.1\", \"Q4 - What Industry do you work in?.2\"}),",
+                "    #\"Changed Type5\" = Table.TransformColumnTypes(#\"Split Column by Delimiter3\",{{\"Q4 - What Industry do you work in?.1\", type text}, {\"Q4 - What Industry do you work in?.2\", type text}}),",
+                "    #\"Removed Columns6\" = Table.RemoveColumns(#\"Changed Type5\",{\"Q4 - What Industry do you work in?.2\"}),",
+                "    #\"Renamed Columns1\" = Table.RenameColumns(#\"Removed Columns6\",{{\"Q1 - Which Title Best Fits your Current Role?.1\", \"Q1 - Which Title Best Fits your Current Role?\"}, {\"Q4 - What Industry do you work in?.1\", \"Q4 - What Industry do you work in?\"}, {\"Q5 - Favorite Programming Language.1\", \"Q5 - Favorite Programming Language\"}, {\"Q11 - Which Country do you live in?.1\", \"Q11 - Which Country do you live in?\"}})",
+                "in",
+                "    #\"Renamed Columns1\""
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_81bfbac6-3346-49cf-a449-fc49b80102e0",
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "85d42ba3-4854-46d8-9e09-d4088bc0aad7",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isHidden": true,
+            "sourceColumn": "[Date]",
+            "formatString": "General Date",
+            "lineageTag": "f6611c2d-67a7-4556-966e-ae9d0238947e",
+            "dataCategory": "PaddedDateTableDates",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Year",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "lineageTag": "3d8e3a27-6492-4ced-bacc-afa34898a151",
+            "dataCategory": "Years",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "MonthNo",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "lineageTag": "09061e64-336a-49ee-bb9f-cbf387816e90",
+            "dataCategory": "MonthOfYear",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Month",
+            "dataType": "string",
+            "isHidden": true,
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "sortByColumn": "MonthNo",
+            "lineageTag": "7fc1227d-bce5-4d72-a05f-8022ace62b1f",
+            "dataCategory": "Months",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "QuarterNo",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "lineageTag": "efe291cc-34dc-4ee0-81e3-893b5fe4d99c",
+            "dataCategory": "QuarterOfYear",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Quarter",
+            "dataType": "string",
+            "isHidden": true,
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "sortByColumn": "QuarterNo",
+            "lineageTag": "9a23ab37-1c6c-458a-8aad-e0decfde1f91",
+            "dataCategory": "Quarters",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Day",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "lineageTag": "eb36c4c0-9caf-44cb-9d0c-9cb2907ba31a",
+            "dataCategory": "DayOfMonth",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DateTableTemplate_81bfbac6-3346-49cf-a449-fc49b80102e0",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))"
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "lineageTag": "116f033c-0cf2-4162-9b41-6618462cec7d",
+            "levels": [
+              {
+                "name": "Year",
+                "ordinal": 0,
+                "column": "Year",
+                "lineageTag": "196a7257-8154-4315-98f4-99cc24f01dca"
+              },
+              {
+                "name": "Quarter",
+                "ordinal": 1,
+                "column": "Quarter",
+                "lineageTag": "31697131-999b-42f7-a922-eba8b44b9469"
+              },
+              {
+                "name": "Month",
+                "ordinal": 2,
+                "column": "Month",
+                "lineageTag": "971629e8-6888-45d8-9aec-ccd5d9e5d060"
+              },
+              {
+                "name": "Day",
+                "ordinal": 3,
+                "column": "Day",
+                "lineageTag": "42e27089-cfb3-4ec1-8564-a58c0a12ee3b"
+              }
+            ],
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_8285e371-93b5-479c-af97-401469f560d5",
+        "isHidden": true,
+        "showAsVariationsOnly": true,
+        "lineageTag": "9386a039-b737-4bc8-93c9-6e1af25a557e",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isHidden": true,
+            "sourceColumn": "[Date]",
+            "formatString": "General Date",
+            "lineageTag": "f33ec54b-48ad-4183-b374-6aa74207cbdc",
+            "dataCategory": "PaddedDateTableDates",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Year",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "lineageTag": "cbcec1a9-749e-4ab2-8cb6-87b89f3a3a9f",
+            "dataCategory": "Years",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "MonthNo",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "lineageTag": "79c9983d-bfd5-4e8b-9750-6f61ded222af",
+            "dataCategory": "MonthOfYear",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Month",
+            "dataType": "string",
+            "isHidden": true,
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "sortByColumn": "MonthNo",
+            "lineageTag": "8f77918b-7d90-4d05-ac7d-d55d09b94b60",
+            "dataCategory": "Months",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "QuarterNo",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "lineageTag": "e0deff57-36a2-4239-b61f-6306c92e4f70",
+            "dataCategory": "QuarterOfYear",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Quarter",
+            "dataType": "string",
+            "isHidden": true,
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "sortByColumn": "QuarterNo",
+            "lineageTag": "2cad2cd3-3227-4ff8-87dc-4a9b013d497c",
+            "dataCategory": "Quarters",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ]
+          },
+          {
+            "type": "calculated",
+            "name": "Day",
+            "dataType": "int64",
+            "isHidden": true,
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "lineageTag": "c6c87115-20fd-4344-b592-0da9ecd62604",
+            "dataCategory": "DayOfMonth",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "LocalDateTable_8285e371-93b5-479c-af97-401469f560d5",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "Calendar(Date(Year(MIN('Data Professional Survey'[Date Taken (America/New_York)])), 1, 1), Date(Year(MAX('Data Professional Survey'[Date Taken (America/New_York)])), 12, 31))"
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "lineageTag": "3923406f-c98e-4341-8038-543c76edf4b9",
+            "levels": [
+              {
+                "name": "Year",
+                "ordinal": 0,
+                "column": "Year",
+                "lineageTag": "c7a51e31-e500-430e-aa25-3be5f9ebf8ed"
+              },
+              {
+                "name": "Quarter",
+                "ordinal": 1,
+                "column": "Quarter",
+                "lineageTag": "84d01dff-dd33-4507-8fb8-7a8aa899bdba"
+              },
+              {
+                "name": "Month",
+                "ordinal": 2,
+                "column": "Month",
+                "lineageTag": "1c885b07-d8c8-4f32-98de-d31ad0328454"
+              },
+              {
+                "name": "Day",
+                "ordinal": 3,
+                "column": "Day",
+                "lineageTag": "b426d5da-0ec8-44af-90cf-7f165742f51a"
+              }
+            ],
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "2ce2cf43-91d6-4dd6-b75a-71152d487036",
+        "fromTable": "Data Professional Survey",
+        "fromColumn": "Date Taken (America/New_York)",
+        "toTable": "LocalDateTable_8285e371-93b5-479c-af97-401469f560d5",
+        "toColumn": "Date",
+        "joinOnDateBehavior": "datePartOnly"
+      }
+    ],
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Version": "3.5.0",
+            "Language": "en-US",
+            "Entities": {
+              "data_professional_survey": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "data professional survey": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "survey": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "professional survey": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "information professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.609
+                    }
+                  },
+                  {
+                    "fact professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.609
+                    }
+                  },
+                  {
+                    "info professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.609
+                    }
+                  },
+                  {
+                    "statistic professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.609
+                    }
+                  },
+                  {
+                    "document professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "figure professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "record professional survey": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "data professional examination": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  },
+                  {
+                    "data professional investigation": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  },
+                  {
+                    "data professional inspection": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.unique_ID": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Unique ID"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "unique ID": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "unique identification": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "unique identity": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "unique identifier": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "unique credential": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.727
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.email": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Email"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "email": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "correspondence": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.476
+                    }
+                  },
+                  {
+                    "message": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.452
+                    }
+                  },
+                  {
+                    "communication": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.452
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.date_taken_america_New_York": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Date Taken (America/New_York)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "date taken (america/New_York)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date": {
+                      "State": "Generated",
+                      "Weight": 0.7
+                    }
+                  },
+                  {
+                    "date taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "date taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "VariationSource": "Date Taken (America/New_York)",
+                    "VariationSet": "Variation",
+                    "Hierarchy": "Date Hierarchy"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "date hierarchy taken ( america / New_York )": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date hierarchy": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date hierarchy taken ( america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date hierarchy taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.year": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "VariationSource": "Date Taken (America/New_York)",
+                    "VariationSet": "Variation",
+                    "Hierarchy": "Date Hierarchy",
+                    "HierarchyLevel": "Year"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "year taken ( america / New_York )": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "year": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date taken (america/New_York) year": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "year taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "year taken ( america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "year taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken ( america New_York ) year": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York) year": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "new_york) yr": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.762
+                    }
+                  },
+                  {
+                    "yr": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.736
+                    }
+                  },
+                  {
+                    "yr taken ( america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.quarter": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "VariationSource": "Date Taken (America/New_York)",
+                    "VariationSet": "Variation",
+                    "Hierarchy": "Date Hierarchy",
+                    "HierarchyLevel": "Quarter"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "quarter taken ( america / New_York )": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "quarter": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date taken (america/New_York) quarter": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "quarter taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "quarter taken ( america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "quarter taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken ( america New_York ) quarter": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York) quarter": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "new_york) qtr": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.846
+                    }
+                  },
+                  {
+                    "qtr": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.818
+                    }
+                  },
+                  {
+                    "qtr taken ( america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.686
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.month": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "VariationSource": "Date Taken (America/New_York)",
+                    "VariationSet": "Variation",
+                    "Hierarchy": "Date Hierarchy",
+                    "HierarchyLevel": "Month"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "month taken ( america / New_York )": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "month": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date taken (america/New_York) month": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "month taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "month taken ( america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "month taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken ( america New_York ) month": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York) month": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "new_york) mth": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.762
+                    }
+                  },
+                  {
+                    "mth": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.736
+                    }
+                  },
+                  {
+                    "mth taken ( america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.day": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "VariationSource": "Date Taken (America/New_York)",
+                    "VariationSet": "Variation",
+                    "Hierarchy": "Date Hierarchy",
+                    "HierarchyLevel": "Day"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "day taken ( america / New_York )": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "day": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "date taken (america/New_York) day": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "day taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "day taken ( america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "day taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "date taken ( america New_York ) day": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York) day": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.time_taken_america_New_York": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Time Taken (America/New_York)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "time taken (america/New_York)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "time": {
+                      "State": "Generated",
+                      "Weight": 0.7
+                    }
+                  },
+                  {
+                    "time taken": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "time taken (america": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "time taken ( america New_York )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "New_York)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "duration taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "interval taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "moment taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.617
+                    }
+                  },
+                  {
+                    "period taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  },
+                  {
+                    "timetable taken (america": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.time_spent": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Time Spent"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "time spent": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "time": {
+                      "State": "Generated",
+                      "Weight": 0.7
+                    }
+                  },
+                  {
+                    "duration spent": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "interval spent": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "moment spent": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "period spent": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.727
+                    }
+                  },
+                  {
+                    "timetable spent": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.727
+                    }
+                  }
+                ],
+                "SemanticType": "Time"
+              },
+              "data_professional_survey.Q1__which_title_best_fit_your_current_role": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q1 - Which Title Best Fits your Current Role?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q1 - which title best fit your current role?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q1 which title best fit your current role?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Job Title": {
+                      "State": "Suggested",
+                      "Source": {
+                        "Type": "External",
+                        "Agent": "PowerBI.VisualColumnRename"
+                      },
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q2__did_you_switch_careers_into_data": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q2 - Did you switch careers into Data?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q2 - did you switch careers into data?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q2 - did you switch career into data?": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.78
+                    }
+                  },
+                  {
+                    "Q2 did you switch careers into data?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q2 did you switch career into data?": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.7566
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q3__current_yearly_salary_in_USD": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q3 - Current Yearly Salary (in USD)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q3 - current yearly salary (in USD)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q3 - current yearly salary": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q3 current yearly salary (in USD)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.average_salary": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Average Salary"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "average salary": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "salary": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "average income": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "average money": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "average remuneration": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "average payment": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "income": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  },
+                  {
+                    "money": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  },
+                  {
+                    "remuneration": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  },
+                  {
+                    "payment": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  },
+                  {
+                    "average pay": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.485
+                    }
+                  },
+                  {
+                    "average wage": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.485
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q4__what_industry_do_you_work_in": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q4 - What Industry do you work in?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q4 - what industry do you work in?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q4 what industry do you work in?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q5__favorite_programming_language": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q5 - Favorite Programming Language"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q5 - favorite programming language": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q5 favorite programming language": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "language": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "programming language": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "favorite programming language": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "q5 - favorite programming idiom": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.494
+                    }
+                  },
+                  {
+                    "q5 - favorite programming lingo": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.494
+                    }
+                  },
+                  {
+                    "q5 - favorite programming dialect": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.494
+                    }
+                  },
+                  {
+                    "q5 - favorite programming patois": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.494
+                    }
+                  },
+                  {
+                    "q5 favorite programming idiom": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.489
+                    }
+                  },
+                  {
+                    "q5 favorite programming lingo": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.489
+                    }
+                  },
+                  {
+                    "q5 favorite programming dialect": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.489
+                    }
+                  },
+                  {
+                    "q5 favorite programming patois": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.489
+                    }
+                  },
+                  {
+                    "favorite programming idiom": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  },
+                  {
+                    "favorite programming lingo": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_salary": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Salary)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (salary)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (salary)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (work/life balance)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following? (work": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following ? ( work life balance )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "life balance)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (work": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following ? ( work life balance )": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Coworkers)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (coworkers)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following? (coworker)": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.78
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (coworkers)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (coworker)": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.7566
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_management": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Management)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (management)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (management)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Upward Mobility)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (upward mobility)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (upward mobility)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q6 - How Happy are you in your Current Position with the following? (Learning New Things)"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q6 - how happy are you in your current position with the following? (learning new things)": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following? (learning new thing)": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.78
+                    }
+                  },
+                  {
+                    "Q6 - how happy are you in your current position with the following?": {
+                      "State": "Generated",
+                      "Weight": 0.75
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (learning new things)": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q6 how happy are you in your current position with the following? (learning new thing)": {
+                      "Type": "Noun",
+                      "State": "Generated",
+                      "Weight": 0.7566
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q7__how_difficult_was_it_for_you_to_break_into_data": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q7 - How difficult was it for you to break into Data?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q7 - how difficult was it for you to break into data?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q7 how difficult was it for you to break into data?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q8 - If you were to look for a new job today, what would be the most important thing to you?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q8 - if you were to look for a new job today, what would be the most important thing to you?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q8 if you were to look for a new job today, what would be the most important thing to you?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q9__male_female": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q9 - Male/Female?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q9 - male/female?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q9 - male": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q9 - male female ?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "female?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q9 male": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "male": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "Q9 male female ?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "q9 - bloke": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  },
+                  {
+                    "q9 - boy": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  },
+                  {
+                    "q9 - fella": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  },
+                  {
+                    "q9 - gentleman": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.482
+                    }
+                  },
+                  {
+                    "masculine": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.476
+                    }
+                  },
+                  {
+                    "macho": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.476
+                    }
+                  },
+                  {
+                    "q9 bloke": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.475
+                    }
+                  },
+                  {
+                    "q9 boy": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.475
+                    }
+                  },
+                  {
+                    "q9 fella": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.475
+                    }
+                  },
+                  {
+                    "q9 gentleman": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.475
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q10__current_age": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q10 - Current Age"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q10 - current age": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q10 current age": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "age": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "current age": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "q10 - latest age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  },
+                  {
+                    "q10 - contemporary age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  },
+                  {
+                    "q10 - present age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.599
+                    }
+                  },
+                  {
+                    "q10 latest age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "q10 contemporary age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "q10 present age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.591
+                    }
+                  },
+                  {
+                    "latest age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.582
+                    }
+                  },
+                  {
+                    "contemporary age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.582
+                    }
+                  },
+                  {
+                    "present age": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.582
+                    }
+                  },
+                  {
+                    "q10 - current oldness": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.514
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q11__which_country_do_you_live_in": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q11 - Which Country do you live in?"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q11 - which country do you live in?": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q11 which country do you live in?": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q12__highest_level_of_education": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q12 - Highest Level of Education"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q12 - highest level of education": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q12 highest level of education": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "q12 highest quantity of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.78
+                    }
+                  },
+                  {
+                    "q12 highest threshold of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.78
+                    }
+                  },
+                  {
+                    "q12 highest amount of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.757
+                    }
+                  },
+                  {
+                    "q12 highest grade of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.757
+                    }
+                  },
+                  {
+                    "q12 highest point of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.757
+                    }
+                  },
+                  {
+                    "q12 highest rank of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.757
+                    }
+                  },
+                  {
+                    "q12 highest tier of education": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.757
+                    }
+                  }
+                ]
+              },
+              "data_professional_survey.Q13__ethnicity": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Data Professional Survey",
+                    "ConceptualProperty": "Q13 - Ethnicity"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Q13 - ethnicity": {
+                      "State": "Generated"
+                    }
+                  },
+                  {
+                    "Q13 ethnicity": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "ethnicity": {
+                      "State": "Generated",
+                      "Weight": 0.97
+                    }
+                  },
+                  {
+                    "q13 - civilization": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  },
+                  {
+                    "q13 - society": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  },
+                  {
+                    "q13 - origin": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.508
+                    }
+                  },
+                  {
+                    "q13 civilization": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "q13 society": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "q13 origin": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.5
+                    }
+                  },
+                  {
+                    "q13 - background": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.492
+                    }
+                  },
+                  {
+                    "q13 - culture": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.492
+                    }
+                  },
+                  {
+                    "civilization": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  },
+                  {
+                    "society": {
+                      "Type": "Noun",
+                      "State": "Suggested",
+                      "Source": {
+                        "Agent": "Thesaurus"
+                      },
+                      "Weight": 0.491
+                    }
+                  }
+                ]
+              }
+            },
+            "Relationships": {
+              "data_professional_survey_date_taken_america_New_York_variation_date_hierarchy_has_month": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.month": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.month"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.month"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "date_hierarchy_taken__america___New_York__have_month_taken__america___New_York_"
+                  }
+                ]
+              },
+              "data_professional_survey_date_taken_america_New_York_variation_date_hierarchy_has_quarter": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.quarter": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.quarter"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.quarter"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "date_hierarchy_taken__america___New_York__have_quarter_taken__america___New_York_"
+                  }
+                ]
+              },
+              "data_professional_survey_date_taken_america_New_York_variation_date_hierarchy_has_year": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.year": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.year"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.year"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "date_hierarchy_taken__america___New_York__have_year_taken__america___New_York_"
+                  }
+                ]
+              },
+              "data_professional_survey_date_taken_america_New_York_has_variation_date_hierarchy": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey.date_taken_america_New_York": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey.date_taken_america_New_York"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "date_taken_america_New_York_have_date_hierarchy_taken__america___New_York_"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q13__ethnicity": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q13__ethnicity": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q13__ethnicity"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q13__ethnicity"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q13__ethnicities"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q12__highest_level_of_education": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q12__highest_level_of_education": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q12__highest_level_of_education"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q12__highest_level_of_education"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q12__highest_level_of_education"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q11__which_country_do_you_live_in": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q11__which_country_do_you_live_in": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q11__which_country_do_you_live_in"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q11__which_country_do_you_live_in"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q11__which_country_do_you_live_in"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q10__current_age": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q10__current_age": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q10__current_age"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q10__current_age"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q10__current_ages"
+                  },
+                  {
+                    "Adjective": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Adjectives": [
+                        {
+                          "old": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Antonyms": [
+                        {
+                          "young": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Measurement": {
+                        "Role": "data_professional_survey.Q10__current_age"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "Q10__current_age_indicates_how_old_data_professional_surveys_are"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q9__male_female": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q9__male_female": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q9__male_female"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q9__male_female"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q9__male_female"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q8__if_you_were_to_look_for_a_new_job_today_what_would_be_the_most_important_thing_to_you"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q7__how_difficult_was_it_for_you_to_break_into_data": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q7__how_difficult_was_it_for_you_to_break_into_data": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q7__how_difficult_was_it_for_you_to_break_into_data"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q7__how_difficult_was_it_for_you_to_break_into_data"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q7__how_difficult_was_it_for_you_to_break_into_data"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_learning_new_things"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_upward_mobility"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_management": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_management": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_management"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_management"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_management"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_coworkers"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_work_life_balance"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q6__how_happy_are_you_in_your_current_position_with_the_following_salary": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_salary": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_salary"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q6__how_happy_are_you_in_your_current_position_with_the_following_salary"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q6__how_happy_are_you_in_your_current_position_with_the_following_salary"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q5__favorite_programming_language": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q5__favorite_programming_language": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q5__favorite_programming_language"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q5__favorite_programming_language"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q5__favorite_programming_languages"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q4__what_industry_do_you_work_in": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q4__what_industry_do_you_work_in": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q4__what_industry_do_you_work_in"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q4__what_industry_do_you_work_in"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q4__what_industry_do_you_work_in"
+                  }
+                ]
+              },
+              "data_professional_survey_has_average_salary": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.average_salary": {
+                    "Target": {
+                      "Entity": "data_professional_survey.average_salary"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.average_salary"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_average_salaries"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q3__current_yearly_salary_in_USD": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q3__current_yearly_salary_in_USD": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q3__current_yearly_salary_in_USD"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q3__current_yearly_salary_in_USD"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q3__current_yearly_salary_in_USD"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q2__did_you_switch_careers_into_data": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q2__did_you_switch_careers_into_data": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q2__did_you_switch_careers_into_data"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q2__did_you_switch_careers_into_data"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q2__did_you_switch_careers_into_data"
+                  }
+                ]
+              },
+              "data_professional_survey_has_Q1__which_title_best_fit_your_current_role": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q1__which_title_best_fit_your_current_role": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q1__which_title_best_fit_your_current_role"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.Q1__which_title_best_fit_your_current_role"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_Q1__which_title_best_fit_your_current_role"
+                  }
+                ]
+              },
+              "data_professional_survey_has_time_spent": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.time_spent": {
+                    "Target": {
+                      "Entity": "data_professional_survey.time_spent"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.time_spent"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_time_spent"
+                  }
+                ]
+              },
+              "data_professional_survey_has_time_taken_america_New_York": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.time_taken_america_New_York": {
+                    "Target": {
+                      "Entity": "data_professional_survey.time_taken_america_New_York"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.time_taken_america_New_York"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_time_taken_america_New_York"
+                  }
+                ]
+              },
+              "data_professional_survey_has_date_taken_america_New_York": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_date_taken_america_New_York"
+                  }
+                ]
+              },
+              "data_professional_survey_has_email": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.email": {
+                    "Target": {
+                      "Entity": "data_professional_survey.email"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.email"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_emails"
+                  }
+                ]
+              },
+              "data_professional_survey_has_unique_ID": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.unique_ID": {
+                    "Target": {
+                      "Entity": "data_professional_survey.unique_ID"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.unique_ID"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_have_unique_ID"
+                  }
+                ]
+              },
+              "data_professional_survey_in_Q11__which_country_do_you_live_in": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.Q11__which_country_do_you_live_in": {
+                    "Target": {
+                      "Entity": "data_professional_survey.Q11__which_country_do_you_live_in"
+                    }
+                  }
+                },
+                "SemanticSlots": {
+                  "Where": {
+                    "Role": "data_professional_survey.Q11__which_country_do_you_live_in"
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Preposition": {
+                      "Subject": {
+                        "Role": "data_professional_survey"
+                      },
+                      "Prepositions": [
+                        {
+                          "in": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Object": {
+                        "Role": "data_professional_survey.Q11__which_country_do_you_live_in"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "data_professional_surveys_are_in_Q11__which_country_do_you_live_in"
+                  }
+                ]
+              },
+              "data_professional_survey_is_spent_on_time_spent": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.time_spent": {
+                    "Target": {
+                      "Entity": "data_professional_survey.time_spent"
+                    }
+                  }
+                },
+                "SemanticSlots": {
+                  "When": {
+                    "Role": "data_professional_survey.time_spent"
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Verb": {
+                      "Verbs": [
+                        {
+                          "spend": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Object": {
+                        "Role": "data_professional_survey"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.9,
+                    "ID": "data_professional_surveys_are_spent_on_time_spent"
+                  }
+                ]
+              },
+              "data_professional_survey_is_taken_on_time_taken_america_New_York": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.time_taken_america_New_York": {
+                    "Target": {
+                      "Entity": "data_professional_survey.time_taken_america_New_York"
+                    }
+                  }
+                },
+                "SemanticSlots": {
+                  "When": {
+                    "Role": "data_professional_survey.time_taken_america_New_York"
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Verb": {
+                      "Verbs": [
+                        {
+                          "take": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Object": {
+                        "Role": "data_professional_survey"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.9,
+                    "ID": "data_professional_surveys_are_taken_on_time_taken_america_New_York"
+                  }
+                ]
+              },
+              "data_professional_survey_is_taken_on_date_taken_america_New_York": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey": {
+                    "Target": {
+                      "Entity": "data_professional_survey"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York"
+                    }
+                  }
+                },
+                "SemanticSlots": {
+                  "When": {
+                    "Role": "data_professional_survey.date_taken_america_New_York"
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Verb": {
+                      "Verbs": [
+                        {
+                          "take": {
+                            "State": "Generated"
+                          }
+                        }
+                      ],
+                      "Object": {
+                        "Role": "data_professional_survey"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.9,
+                    "ID": "data_professional_surveys_are_taken_on_date_taken_america_New_York"
+                  }
+                ]
+              },
+              "data_professional_survey_date_taken_america_New_York_variation_date_hierarchy_has_day": {
+                "Binding": {
+                  "ConceptualEntity": "Data Professional Survey"
+                },
+                "State": "Generated",
+                "Roles": {
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                    }
+                  },
+                  "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.day": {
+                    "Target": {
+                      "Entity": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.day"
+                    }
+                  }
+                },
+                "Phrasings": [
+                  {
+                    "Attribute": {
+                      "Subject": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy"
+                      },
+                      "Object": {
+                        "Role": "data_professional_survey.date_taken_america_New_York.variation.date_hierarchy.day"
+                      }
+                    },
+                    "State": "Generated",
+                    "Weight": 0.99,
+                    "ID": "date_hierarchy_taken__america___New_York__have_day_taken__america___New_York_"
+                  }
+                ]
+              }
+            }
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Data Professional Survey\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.138.782.0 (24.11)"
+      },
+      {
+        "name": "TabularEditor_SerializeOptions",
+        "value": "{\"IgnoreInferredObjects\":true,\"IgnoreInferredProperties\":true,\"IgnoreTimestamps\":true,\"SplitMultilineStrings\":true,\"PrefixFilenames\":false,\"LocalTranslations\":false,\"LocalPerspectives\":false,\"LocalRelationships\":false,\"Levels\":[\"Data Sources\",\"Shared Expressions\",\"Perspectives\",\"Relationships\",\"Roles\",\"Tables\",\"Tables/Columns\",\"Tables/Hierarchies\",\"Tables/Measures\",\"Tables/Partitions\",\"Tables/Calculation Items\",\"Translations\"]}"
+      },
+      {
+        "name": "__TEdtr",
+        "value": "1"
+      }
+    ]
+  }
+}
